@@ -11,12 +11,14 @@ def get_weather(city, params):
 
 
 def main():
-    city = "san francisco"
+    city = "London"
     params = {
-        '': 'nTqu',      
-        'lang': 'en'     
+        '': 'nTqu',
+        'lang': 'en'
     }
     print(get_weather(city, params))
+    print(get_weather("svo", params))
+    print(get_weather("Череповц", params={'': 'nTqmM', 'lang': 'ru'}))
 
 
 if __name__ == "__main__":
