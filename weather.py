@@ -9,13 +9,10 @@ def get_weather(city, params):
 
 
 def main():
-    cities_with_params = [
-        ("London", {'': 'nTqu', 'lang': 'en'}),
-        ("svo", {'': 'nTqu', 'lang': 'en'}),
-        ("Череповец", {'': 'nTqmM', 'lang': 'ru'})
-    ]
-
-    for city, params in cities_with_params:
+    cities = ("London", "svo", "Череповец")
+    params = {'': 'nTqmM', 'lang': 'ru'}
+        
+    for city in cities:
         weather_text = get_weather(city, params)
         print(f"Погода в {city}: {weather_text.strip()}")
 
